@@ -8,11 +8,11 @@ tags: [meta, tech]
 
 ![my lazyvim fork](assets/borah-nvim.webp)
 
-i got into vim motions because i was learning touch-typing and got tired of my hands leaving the home row. installed the vim emulation plugin on vscode, which was fine until it wasn't. eventually i just bit the bullet and ran vimtutor. the first week was miserable. the second week was slightly less miserable. by the third week i couldn't go back.
+i got into vim motions because i was learning touch-typing and got tired of my hands leaving the home row. installed the vim emulation plugin on vscode, which was fine until it wasn't. eventually i just bit the bullet and ran vimtutor. the first week was miserable. the second week was slightly less miserable. by the third week i was still miserable. as time went, i got used to the motions.
 
-started with vanilla neovim and packer. tried a few configs off github and youtube. went through the phase of building my own from scratch because apparently i hate free time. eventually landed on lazyvim as a base, it handles the boring stuff like plugin management and lazy-loading so you can focus on the parts that actually matter. this is my fork.
+started with vanilla neovim and packer. tried a few configs off github and youtube. went through the phase of building my own from scratch because i was feeling adventurous. eventually landed on lazyvim as a base, it handles the boring stuff like plugin management and lazy-loading so you can focus on the parts that actually matter. this is my fork.
 
-[Here](https://github.com/abhinavborah/borah-nvim) is the github repo!
+[here](https://github.com/abhinavborah/borah-nvim) is the github repo!
 
 as a disclaimer, i update this whenever i remember to, so things might be broken. you've been warned.
 
@@ -20,11 +20,11 @@ as a disclaimer, i update this whenever i remember to, so things might be broken
 
 it started as a clean lazyvim install. you can't leave well enough alone, right?
 
-gruvbox, obviously. i put it on everything. it's the colorscheme here instead of the default because it just works for me.
+gruvbox, obviously. i put it on everything.
 
 some funny ascii art in the startup screen via snacks.nvim. makes opening it feel less sterile. small thing, but it matters.
 
-ui stuff: neo-tree on the right (more room for code, doesn't get in the way while toggling), lualine themed to match, incline for floating file info, noice with lsp borders, nvim-notify. i played around with transparency too. currently off, but the option's there if i'm feeling moody.
+ui stuff: neo-tree on the right (more room for code, doesn't get in the way while toggling), lualine themed to match, incline for floating file info, noice with lsp borders, nvim-notify. i played around with transparency too. currently off, but the option's there.
 
 ## dev stuff
 
@@ -45,7 +45,7 @@ reads from `input.txt` for quick testing. saved me a bunch of time. i use the sa
 
 render-markdown.nvim for live preview. lazygit integration so i don't have to leave the terminal. vim-tmux-navigator for pane jumping between neovim and tmux. vim-visual-multi for multi-cursor editing. spell check on for text files, off for JSON because nobody needs red squiggles under their keys.
 
-oh, `<Tab>` mapped to `%` for jumping between brackets. i don't know why this isn't default.
+oh, `<Tab>` mapped to `%` for jumping between brackets. im used to it over the defaults now.
 
 ## structure
 
@@ -53,7 +53,7 @@ split into modular files under `lua/plugins/`: colorscheme, coding, lsp, tex, ui
 
 ## what you need
 
-- neovim (i mean no-brainer)
+- neovim (i mean cmon now)
 - fzf
 - lazygit (nicer git integration)
 - a C++ compiler (i'm using gcc via homebrew on macOS) if you want the compile/run feature
