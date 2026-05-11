@@ -8,7 +8,7 @@ tags: [tech]
 
 Crayte (pronounced "create") (see how funny I am) is a real-time 3D renderer written in C. It uses SDL2 for windowing and input handling, with no other dependencies.
 
-![crayte-working-demo](assets/crayte-demo.webp)
+![crayte-working-demo](assets/crayte-demo.gif)
 
 ## why i built it
 
