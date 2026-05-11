@@ -1,5 +1,5 @@
 ---
-title: "Running Hermes Agent on a ThinkPad SL400"
+title: "running hermes agent on a thinkpad sl400"
 tags:
   - hermes-agent
   - arch-linux
