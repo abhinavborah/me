@@ -1,6 +1,14 @@
-# Running Hermes Agent on a 15-Year-Old ThinkPad SL400
+---
+title: "Running Hermes Agent on a ThinkPad SL400"
+tags:
+  - hermes-agent
+  - arch-linux
+  - thinkpad
+---
 
-I set up my AI agent on a laptop older than some of my friends' kids. Here's what actually happened.
+*Hermes Agent is an open-source autonomous AI agent built by Nous Research. It has a built-in learning loop — it creates skills from experience, persists knowledge across sessions, searches its own conversation history, and builds a model of who you are over time. It runs locally, connects to any LLM provider, and can be reached via Telegram or Discord while it works on your machine.*
+
+I set up Hermes Agent on my ThinkPad SL400. Here's what actually happened.
 
 ---
 
