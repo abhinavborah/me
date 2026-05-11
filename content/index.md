@@ -12,7 +12,7 @@ Hey, thank you for taking the time to visit my site. This site aims at being a b
 > মোৰ ব্লগলৈ আপোনাক স্বাগতম জনাইছো।
 > ("I welcome you to my blog" in Assamese)
 
-![hi-there](./assets/hi-there.png)
+![hi-there](./assets/hi-there.webp)
 
 ## **_How to navigate through the site_**
 

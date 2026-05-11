@@ -17,7 +17,10 @@
     "check": "tsc --noEmit && npx prettier . --check",
     "format": "npx prettier . --write",
     "test": "tsx --test",
-    "profile": "0x -D prof ./quartz/bootstrap-cli.mjs build --concurrency=1"
+    "profile": "0x -D prof ./quartz/bootstrap-cli.mjs build --concurrency=1",
+    "sync:wiki": "node scripts/sync-wiki.js",
+    "build:wiki": "npm run sync:wiki && npx quartz build",
+    "serve:wiki": "npm run sync:wiki && npx quartz build --serve"
   },
   "engines": {
     "npm": ">=10.9.2",

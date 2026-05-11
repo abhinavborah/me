@@ -7,5 +7,7 @@ tsconfig.tsbuildinfo
 .obsidian
 .quartz-cache
 private/
+scripts/
+.wiki-build/
 .replit
 replit.nix
