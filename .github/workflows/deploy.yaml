@@ -40,6 +40,32 @@ jobs:
       url: ${{ steps.deployment.outputs.page_url }}
     runs-on: ubuntu-latest
     steps:
-      - name: Deploy to GitHub Pages
+      - name: Deploy to GitHub Pages (attempt 1)
+        id: deployment
+        uses: actions/deploy-pages@v4
+
+  # ponytail: Pages deploy action polls GitHub's status API and flakes ~"Deployment failed, try again later".
+  # Two conditional retries gated on previous job failure absorb transient backend hiccups.
+  deploy_retry_2:
+    needs: [build, deploy]
+    if: ${{ needs.deploy.result == 'failure' }}
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    runs-on: ubuntu-latest
+    steps:
+      - name: Deploy to GitHub Pages (attempt 2)
+        id: deployment
+        uses: actions/deploy-pages@v4
+
+  deploy_retry_3:
+    needs: [build, deploy_retry_2]
+    if: ${{ needs.deploy_retry_2.result == 'failure' }}
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    runs-on: ubuntu-latest
+    steps:
+      - name: Deploy to GitHub Pages (attempt 3)
         id: deployment
         uses: actions/deploy-pages@v4
